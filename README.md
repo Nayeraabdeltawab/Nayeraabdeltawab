@@ -1,7 +1,7 @@
 
 # Nayera Abdeltawab
 
-[![Last Updated](https://img.shields.io/badge/Last_Updated-November_2026-blue)](https://github.com/Nayera2222)
+
 
 ## About Me
 
